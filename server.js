@@ -1,5 +1,5 @@
 /**
- * Recruiting Reports — MCP Server
+ * Talent Collective Recruiting Report MCP
  *
  * Exposes 60+ industry recruiting benchmark reports as searchable MCP tools.
  *
@@ -532,6 +532,7 @@ export function serverInfo() {
   const newest = [...reports].sort(byNewest)[0];
   return {
     name: "recruiting-reports-mcp",
+    title: "Talent Collective Recruiting Report MCP",
     version: VERSION,
     reports: reports.length,
     sources: availableSources().length,
@@ -710,7 +711,8 @@ const text = (t) => ({ content: [{ type: "text", text: t }] });
 
 function createMcpServer() {
   const s = new McpServer({
-    name: "Recruiting Reports",
+    name: "talent-collective-recruiting-report-mcp",
+    title: "Talent Collective Recruiting Report MCP",
     version: VERSION,
   }, {
     instructions: buildInstructions(),
