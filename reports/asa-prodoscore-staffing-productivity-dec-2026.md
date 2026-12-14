@@ -1,12 +1,14 @@
-# ASA + Prodoscore — December 2026 Staffing Productivity Report
-
-**Source:** https://americanstaffing.net/posts/2026/06/04/staffing-productivity-report/
-**Published:** 2026-12-01
-**Data:** ~1.6 million monthly data points from the Prodoscore workforce productivity platform, drawn from staffing firm recruiter activity across the U.S.; benchmarks compare average recruiter performance against top performers by company size
-**Period:** Q3 2026 data (July–September 2026); published for 2027 planning
-**Best for:** Staffing industry productivity benchmarks by firm size, office vs. remote recruiting effectiveness, 2027 planning for staffing operations, AI tool adoption by firm tier
-
 ---
+title: ASA + Prodoscore — December 2026 Staffing Productivity Report
+source: ASA
+year: 2026
+published: "2026-12-01"
+url: "https://americanstaffing.net/posts/2026/06/04/staffing-productivity-report/"
+sample_size: "~1.6 million monthly data points from the Prodoscore workforce productivity platform, drawn from staffing firm recruiter activity across the U.S.; benchmarks compare average recruiter performance against top performers by company size"
+best_for: "Staffing industry productivity benchmarks by firm size, office vs. remote recruiting effectiveness, 2027 planning for staffing operations, AI tool adoption by firm tier"
+---
+
+# ASA + Prodoscore — December 2026 Staffing Productivity Report
 
 ## About the Report
 

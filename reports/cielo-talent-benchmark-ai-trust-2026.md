@@ -1,12 +1,14 @@
-# Cielo — 2026 Talent Benchmark: AI Trust Gap & Candidate Fraud
-
-**Source:** https://www.cielotalent.com/resources/press-room/ta-tech-investment-rose-scale-remains-a-challenge/
-**Published:** 2026-12-08 (Part 2); 2026-10-14 (Part 1)
-**Data:** 396 enterprise HR leaders at organizations with 2,500+ employees; U.S., U.K., and India; survey conducted July 14–September 1, 2026 by Cielo and Researchscape International; results weighted by nominal GDP (not population); no random selection, no margin of error
-**Period:** Survey window July–September 2026
-**Best for:** AI governance and disclosure frameworks in TA, candidate fraud defense strategies, enterprise AI hiring confidence benchmarks, human-vs-autonomous selection debate
-
 ---
+title: "Cielo — 2026 Talent Benchmark: AI Trust Gap & Candidate Fraud"
+source: Cielo
+year: 2026
+published: "2026-12-08"
+url: "https://www.cielotalent.com/resources/press-room/ta-tech-investment-rose-scale-remains-a-challenge/"
+sample_size: "396 enterprise HR leaders at organizations with 2,500+ employees; U.S., U.K., and India; survey conducted July 14–September 1, 2026 by Cielo and Researchscape International; results weighted by nominal GDP (not population); no random selection, no margin of error"
+best_for: "AI governance and disclosure frameworks in TA, candidate fraud defense strategies, enterprise AI hiring confidence benchmarks, human-vs-autonomous selection debate"
+---
+
+# Cielo — 2026 Talent Benchmark: AI Trust Gap & Candidate Fraud
 
 ## About the Report
 

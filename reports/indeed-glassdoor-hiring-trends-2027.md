@@ -1,12 +1,14 @@
-# Indeed & Glassdoor — 2027 U.S. Hiring and Worklife Trends Report
-
-**Source:** https://hiringlab.indeed.com/2026/11/18/indeed-glassdoor-2027-us-hiring-and-worklife-trends-report/
-**Published:** 2026-11-18
-**Data:** Indeed Hiring Lab platform data (trillions of job postings); Glassdoor Economic Research proprietary review data; U.S. BLS JOLTS benchmarks; Indeed Workforce Insights Survey (sample size not disclosed); seniority classification via Indeed's algorithmic text classifier on all U.S. postings
-**Period:** Data through September–October 2026; outlook for 2027
-**Best for:** 2027 labor market scenario planning, Gen Z workforce strategy, entry-vs-senior hiring mix decisions, AI sentiment benchmarking, quit-rate forecasting
-
 ---
+title: "Indeed & Glassdoor — 2027 U.S. Hiring and Worklife Trends Report"
+source: Indeed
+year: 2026
+published: "2026-11-18"
+url: "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoor-2027-us-hiring-and-worklife-trends-report/"
+sample_size: "Indeed Hiring Lab platform data (trillions of job postings); Glassdoor Economic Research proprietary review data; U.S. BLS JOLTS benchmarks; Indeed Workforce Insights Survey (sample size not disclosed); seniority classification via Indeed's algorithmic text classifier on all U.S. postings"
+best_for: "2027 labor market scenario planning, Gen Z workforce strategy, entry-vs-senior hiring mix decisions, AI sentiment benchmarking, quit-rate forecasting"
+---
+
+# Indeed & Glassdoor — 2027 U.S. Hiring and Worklife Trends Report
 
 ## About the Report
 

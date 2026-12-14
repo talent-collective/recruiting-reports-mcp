@@ -1,12 +1,14 @@
-# iCIMS — November 2026 Workforce Report: The U.S. Needs Candidates. EMEA Needs Conversion.
-
-**Source:** https://www.icims.com/resources/november-2026-workforce-report/
-**Published:** 2026-11-19
-**Data:** Proprietary iCIMS platform data from 3M+ global platform users across hundreds of millions of data points; covers U.S. and EMEA labor markets; October 2026 data
-**Period:** October 2026 (reported November 2026)
-**Best for:** Late-2026 labor market snapshot, U.S. vs. EMEA hiring divergence, applicants-per-opening benchmarks, time-to-fill baselines for year-end planning
-
 ---
+title: "iCIMS — November 2026 Workforce Report: The U.S. Needs Candidates. EMEA Needs Conversion."
+source: iCIMS
+year: 2026
+published: "2026-11-19"
+url: "https://www.icims.com/resources/november-2026-workforce-report/"
+sample_size: Proprietary iCIMS platform data from 3M+ global platform users across hundreds of millions of data points; covers U.S. and EMEA labor markets; October 2026 data
+best_for: "Late-2026 labor market snapshot, U.S. vs. EMEA hiring divergence, applicants-per-opening benchmarks, time-to-fill baselines for year-end planning"
+---
+
+# iCIMS — November 2026 Workforce Report: The U.S. Needs Candidates. EMEA Needs Conversion.
 
 ## About the Report
 

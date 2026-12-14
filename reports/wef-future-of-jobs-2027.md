@@ -1,12 +1,16 @@
-# World Economic Forum — Future of Jobs Report 2027
-
-**Source:** https://www.weforum.org/publications/the-future-of-jobs-report-2027
-**Published:** 2026-12-02
-**Data:** 1,500+ employers representing 24M+ workers across 28 industries and 55 economies (~20% of global stock market capitalization); sixth edition of the Future of Jobs Survey
-**Period:** 2027–2032 outlook (survey conducted mid-2026)
-**Best for:** Future skills planning, workforce transformation strategy, employer AI adoption roadmap, 2027–2032 hiring demand forecasting
-
 ---
+title: World Economic Forum — Future of Jobs Report 2027
+source: WEF
+year: 2026
+published: "2026-12-02"
+url: "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
+data_period_start: "2027-01"
+data_period_end: "2032-12"
+sample_size: "1,500+ employers representing 24M+ workers across 28 industries and 55 economies (~20% of global stock market capitalization); sixth edition of the Future of Jobs Survey"
+best_for: "Future skills planning, workforce transformation strategy, employer AI adoption roadmap, 2027–2032 hiring demand forecasting"
+---
+
+# World Economic Forum — Future of Jobs Report 2027
 
 ## About the Survey
 
