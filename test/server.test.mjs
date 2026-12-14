@@ -71,6 +71,7 @@ test("server starts and exposes all 7 tools, all read-only", async () => {
     // Instructions must be top-level (clients ignore them inside serverInfo).
     assert.match(init.result.instructions || "", /CITING DATA/);
     assert.equal(init.result.serverInfo.instructions, undefined);
+    assert.equal(init.result.serverInfo.title, "Talent Collective Recruiting Report MCP");
     notify("notifications/initialized");
 
     const tools = await send("tools/list");
@@ -219,6 +220,7 @@ test("HTTP mode serves /health, /info and MCP tools/list", async () => {
 
     const info = await (await fetch(`${base}/info`)).json();
     assert.equal(info.name, "recruiting-reports-mcp");
+    assert.equal(info.title, "Talent Collective Recruiting Report MCP");
     assert.ok(info.reports >= 30);
 
     const res = await fetch(`${base}/mcp`, {

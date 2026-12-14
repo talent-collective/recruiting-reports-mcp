@@ -1,4 +1,4 @@
-# Recruiting Reports MCP
+# Talent Collective Recruiting Report MCP
 
 A free, always-on knowledge base of 60+ recruiting industry benchmark reports — queryable through Claude using natural language.
 
@@ -39,7 +39,7 @@ Works with any paid Claude plan directly in your browser.
 
 1. Go to [claude.ai](https://claude.ai) and open **Settings → Customize → Connectors**
 2. Click **+** next to Connectors, then choose **Add custom connector**
-3. Give it a name (e.g. `Recruiting Reports`) and paste in the URL:
+3. Give it a name (e.g. `Talent Collective Recruiting Report MCP`) and paste in the URL:
    ```
    https://two026-recruiting-reports.onrender.com/mcp
    ```
