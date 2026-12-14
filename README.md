@@ -1,6 +1,6 @@
 # Recruiting Reports MCP
 
-A free, always-on knowledge base of 30+ recruiting industry benchmark reports — queryable through Claude using natural language.
+A free, always-on knowledge base of 60+ recruiting industry benchmark reports — queryable through Claude using natural language.
 
 Sources include Ashby, Gem, LinkedIn, SHRM, iCIMS, Korn Ferry, HireVue, Greenhouse, Bullhorn, Mercer, Phenom, SignalFire, Criteria Corp, Employ, and Josh Bersin Company. A weekly agent adds new credible reports automatically.
 
@@ -14,6 +14,20 @@ Sources include Ashby, Gem, LinkedIn, SHRM, iCIMS, Korn Ferry, HireVue, Greenhou
 - *"How does recruiter capacity compare across company sizes?"*
 - *"What does Gem's data say about outreach reply rates?"*
 - *"Show me all Ashby reports from 2024"* (uses the structured `filter_reports` tool)
+
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `get_stat` | Pulls every figure for one metric (e.g. "time to fill", "offer acceptance rate") across all reports, newest first, with source and year on each. Filters: source, year range, oldest first. |
+| `search_reports` | Finds a phrase across reports, newest first. Understands plurals and common acronyms (OAR, TTF, NPS, ATS, AI). |
+| `read_report` | Reads one report. Pass `section` to get just one heading. Opens with source, year and a ⚠ dated flag if the data is over two years old. |
+| `get_report_info` | Source, year, data period, sample size, depth and section list for one report, without the full text. |
+| `search_quotes` | Finds quoted lines on a topic. |
+| `filter_reports` | Lists reports by source and year. |
+| `list_reports` | The full index. |
+
+All tools are read-only. `GET /info` on the hosted server returns the version, report count and deployed commit, so you can check which build a connector is using.
 
 ---
 
