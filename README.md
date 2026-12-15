@@ -120,6 +120,14 @@ npm test
 
 **Add a new report:** see [CONTRIBUTING.md](CONTRIBUTING.md) for the frontmatter schema and the canonical source vocabulary.
 
+**Usage stats:** the hosted server can keep daily counts in Supabase so month-over-month numbers outlive Render's log retention (7 to 30 days by plan). It counts tool calls per tool and connections per client app (e.g. `claude-ai`), by Pacific-time day. It never stores queries, report names, IP addresses or session ids.
+
+1. Paste [`sql/001_mcp_usage.sql`](sql/001_mcp_usage.sql) once in the Supabase SQL Editor.
+2. On Render, set `USAGE_SUPABASE_URL` (the project URL) and `USAGE_SUPABASE_KEY` (the anon or publishable key, not the service key). With either unset, counting is off.
+3. Read it with `npm run usage` (same two env vars) or `select * from public.mcp_usage_monthly();` in the SQL Editor.
+
+Counts flush every 60 seconds and on shutdown, so a crash can lose up to a minute of counts. "Connections" counts MCP initialize handshakes, which is closer to "conversations that loaded the connector" than to distinct people.
+
 ---
 
 Questions or suggestions? Open an issue or reach out at [viet@talentcollective.io](mailto:viet@talentcollective.io).

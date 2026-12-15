@@ -20,6 +20,7 @@ import {
   normalize, makeMatcher, hasSearchableWords, provenance, provenanceLabel, depthOf, outline,
   HEADING_RE, TABLE_SEP_RE, isTableRow,
 } from "./lib/text.js";
+import { createUsageCounter } from "./lib/usage.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = __dirname;
@@ -634,7 +635,12 @@ function sanitizeContent(text) {
 
 // ── Usage logging ─────────────────────────────────────────────────────────────
 
+// Daily counts that outlive Render's log retention (lib/usage.js). Off unless
+// USAGE_SUPABASE_URL and USAGE_SUPABASE_KEY are set.
+export const usage = createUsageCounter();
+
 function log(tool, params) {
+  usage.count("tool", tool);
   const ts = new Date().toISOString();
   const detail = Object.entries(params).map(([k, v]) => `${k}="${v}"`).join(" ");
   console.error(`[usage] ${ts} tool=${tool} ${detail}`);
@@ -902,6 +908,7 @@ if (!isMain) {
   // imported as a module — do not bind any transport
 } else if (mode === "stdio") {
   const transport = new StdioServerTransport();
+  server.server.oninitialized = () => usage.count("connect", server.server.getClientVersion()?.name);
   await server.connect(transport);
 } else {
   const port = parseInt(process.env.PORT || "3000", 10);
@@ -924,7 +931,13 @@ if (!isMain) {
     if (req.method === "POST" && req.url === "/mcp") {
       const s = createMcpServer();
       const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
-      res.on("close", () => transport.close());
+      res.on("close", () => {
+        // A fresh server per request, so a client version here means this
+        // request was the connection's initialize.
+        const client = s.server.getClientVersion();
+        if (client) usage.count("connect", client.name);
+        transport.close();
+      });
       await s.connect(transport);
       await transport.handleRequest(req, res);
       return;
@@ -945,4 +958,12 @@ if (!isMain) {
   httpServer.listen(port, () => {
     console.error(`MCP server running at http://0.0.0.0:${port}/mcp`);
   });
+
+  // Render sends SIGTERM on deploys and spin-downs: flush counts first.
+  for (const sig of ["SIGTERM", "SIGINT"]) {
+    process.once(sig, async () => {
+      await usage.stop();
+      process.exit(0);
+    });
+  }
 }

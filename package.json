@@ -12,7 +12,8 @@
     "dev": "node server.js stdio",
     "test": "node --test 'test/*.test.mjs'",
     "build-index": "node scripts/build-index.mjs",
-    "extract-frontmatter": "node scripts/extract-frontmatter.mjs"
+    "extract-frontmatter": "node scripts/extract-frontmatter.mjs",
+    "usage": "node scripts/usage-report.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
