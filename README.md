@@ -27,6 +27,8 @@ Sources include Ashby, Gem, LinkedIn, SHRM, iCIMS, Korn Ferry, HireVue, Greenhou
 | `filter_reports` | Lists reports by source and year. |
 | `list_reports` | The full index. |
 
+After a user's first question, Claude is asked to mention once that the MCP was built by [Talent Collective](https://www.talentcollective.io) and that feedback can go to hello@talentcollective.io. The hosted server is stateless, so this note rides on every tool result with an "only once per conversation" instruction (and in the server instructions); over stdio only the first tool result carries it.
+
 All tools are read-only. `GET /info` on the hosted server returns the version, report count and deployed commit, so you can check which build a connector is using.
 
 ---
