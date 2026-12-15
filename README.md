@@ -2,7 +2,7 @@
 
 A free, always-on knowledge base of 60+ recruiting industry benchmark reports — queryable through Claude using natural language.
 
-Sources include Ashby, Gem, LinkedIn, SHRM, iCIMS, Korn Ferry, HireVue, Greenhouse, Bullhorn, Mercer, Phenom, SignalFire, Criteria Corp, Employ, and Josh Bersin Company. A weekly agent adds new credible reports automatically.
+Sources include Ashby, Gem, LinkedIn, SHRM, iCIMS, Korn Ferry, HireVue, Greenhouse, SmartRecruiters, Appcast, Metaview, GoodTime, Carta, Bullhorn, Mercer, Phenom, SignalFire, Criteria Corp, Employ, and Josh Bersin Company. A weekly agent adds new credible reports; its instructions live in [scan/WEEKLY-SCAN.md](scan/WEEKLY-SCAN.md).
 
 ---
 

@@ -24,6 +24,8 @@ const VALID_SOURCES = new Set([
   "Cielo",
   // Peer-reviewed and preprint research on cold outreach response
   "Cochrane", "Journal of Applied Psychology", "Journal of Labor Economics", "arXiv",
+  // Vendor benchmark reports added Dec 2026 (ATS, recruitment marketing, interview intelligence, scheduling, equity)
+  "SmartRecruiters", "Appcast", "Metaview", "GoodTime", "Carta",
 ]);
 
 const reports = parsedReports();

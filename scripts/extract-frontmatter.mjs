@@ -28,6 +28,8 @@ const SOURCE_MAP = [
   [/manpower\s*group/i,       "ManpowerGroup"],
   [/career\s*builder/i,       "CareerBuilder"],
   [/talent\s*board/i,         "Talent Board"],
+  [/smart\s*recruiters/i,     "SmartRecruiters"],
+  [/good\s*time/i,            "GoodTime"],
   [/korn\s*ferry/i,           "Korn Ferry"],
   [/signal\s*fire/i,          "SignalFire"],
   [/greenhouse/i,             "Greenhouse"],
@@ -47,6 +49,9 @@ const SOURCE_MAP = [
   [/\bpwc\b/i,                "PwC"],
   [/shrm/i,                   "SHRM"],
   [/ashby/i,                  "Ashby"],
+  [/appcast/i,                "Appcast"],
+  [/metaview/i,               "Metaview"],
+  [/\bcarta\b/i,             "Carta"],
   [/\bgem\b/i,                "Gem"],
 ];
 
